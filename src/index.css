@@ -1,0 +1,117 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: black;
+  color: white;
+}
+
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 1rem;
+  line-height: 1.2;
+}
+
+.card {
+  margin-bottom: 1.5rem;
+  padding: 1.5rem;
+  border: 1px solid #333;
+  border-radius: 8px;
+  background-color: #111;
+}
+
+.message {
+  margin-top: 0;
+  font-size: 1.25rem;
+}
+
+.message,
+dd {
+  overflow-wrap: anywhere;
+}
+
+.empty,
+dt {
+  color: #aaa;
+}
+
+.empty {
+  margin: 0;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.25rem 1.5rem;
+  margin: 0 0 1.5rem;
+}
+
+dd {
+  margin: 0;
+}
+
+form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(14rem, 100%), 1fr));
+  gap: 1rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.field-message,
+form button {
+  grid-column: 1 / -1;
+}
+
+input,
+button {
+  width: 100%;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid #555;
+  border-radius: 6px;
+  font: inherit;
+}
+
+input {
+  background-color: black;
+  color: white;
+}
+
+button {
+  border-color: transparent;
+  background-color: #61dafb;
+  color: black;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button.secondary {
+  width: auto;
+  border-color: #555;
+  background-color: transparent;
+  color: white;
+}
+
+input:focus-visible,
+button:focus-visible {
+  outline: 2px solid #61dafb;
+  outline-offset: 2px;
+}
